@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "nexus-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797947822,
+        "narHash": "sha256-80AjoCFNusSSMuf23+kcso2rwkAf18fGAjfpK5wNGAM=",
+        "owner": "fw-ai-external",
+        "repo": "nexus-cli",
+        "rev": "e9d7094e446377fe7a81a50a44f7a2c54cdfa7fa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fw-ai-external",
+        "ref": "main",
+        "repo": "nexus-cli",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nexus-src": "nexus-src",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

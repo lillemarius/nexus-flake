@@ -39,15 +39,13 @@
 
             src = nexus-src;
 
-            postUnpack = ''
-              sourceRoot="$sourceRoot/packages/setup-cli"
-            '';
+            sourceRoot = "source/packages/setup-cli";
 
             inherit nodejs;
 
             # Requires packages/setup-cli/package-lock.json.
             # Replace with the "got:" hash reported by the first nix build.
-            npmDepsHash = lib.fakeHash;
+            npmDepsHash = "sha256-Fhmakc5xIOjwl2Kynz/pGTjGtx9y8kZgs9I8AcCO7fE=";
 
             npmFlags = [ "--omit=dev" ];
             npm_config_ignore_scripts = "true";
